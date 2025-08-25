@@ -1,0 +1,5 @@
+{
+  "name": "家庭理財管家 (Family Budget Tracker)",
+  "description": "一個用於記帳和控制家庭預算的行動網頁應用程式。使用 Gemini AI 智能記帳，所有資料都安全地儲存在您的裝置上。",
+  "requestFramePermissions": []
+}
